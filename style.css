@@ -1,3 +1,8 @@
+
+/* =================================
+GLOBAL
+================================= */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -12,17 +17,14 @@ html,
 body {
   width: 100%;
   height: 100%;
-  overflow: hidden;
 }
 
 body {
   position: relative;
-
   width: 100%;
   height: 100vh;
 
   color: #000;
-
   font-family: Arial, Helvetica, sans-serif;
 
   background-image: url("IMG_3888.jpg");
@@ -37,23 +39,18 @@ BACKGROUND
 
 body::before {
   content: "";
-
   position: fixed;
   inset: 0;
-
   z-index: 0;
 
   background: rgba(255, 255, 255, 0.95);
-
   pointer-events: none;
 }
 
 body::after {
   content: "";
-
   position: fixed;
   inset: 0;
-
   z-index: 0;
 
   backdrop-filter: blur(4px);
@@ -70,11 +67,10 @@ MAIN PAGE
   position: relative;
   z-index: 1;
 
-  width: 100vw;
+  width: 100%;
   height: 100vh;
 
   margin: 0;
-
   overflow: hidden;
 
   text-align: center;
@@ -86,28 +82,21 @@ BRAND
 
 .hero {
   width: 100%;
-
   padding-top: 3.5vh;
-
   text-align: center;
 }
 
 .hero h1 {
   font-family: "Times New Roman", Times, serif;
-
   font-size: clamp(48px, 4.8vw, 68px);
-
   font-weight: 400;
-
   letter-spacing: 3px;
-
   line-height: 1;
 }
 
 .short-line {
   width: 430px;
   max-width: 55vw;
-
   height: 1px;
 
   margin: 7px auto 11px;
@@ -117,13 +106,9 @@ BRAND
 
 .slogan {
   font-family: "Times New Roman", Times, serif;
-
   font-size: clamp(22px, 2.2vw, 31px);
-
   font-weight: 400;
-
-  line-height: 1;
-
+  line-height: 1.2;
   white-space: nowrap;
 }
 
@@ -135,170 +120,164 @@ SERVICES
   width: 80%;
   max-width: 1000px;
 
-  margin: 10vh auto 0;
+  margin: 5vh auto 0;
 
   display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-
-  column-gap: 85px;
+  column-gap: 40px;
+  row-gap: 24px;
 
   text-align: left;
-
   align-items: start;
-
-  transform: translateY(20px);
+  transform: none;
 }
 
 .service-card {
   min-width: 0;
-
   width: 100%;
 }
 
-.service-card h2 {
-  font-family: "Times New Roman", Times, serif;
+/* Promotion occupies the entire first row */
 
-  font-size: 25px;
-
-  font-weight: 400;
-
-  line-height: 1.1;
-
-  margin-bottom: 11px;
-
-  white-space: normal;
+.promotion-card {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 5px 20px 15px;
 }
 
-.service-card.citizenship {
-  position: static;
+.promotion-card h2 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 700;
+  color: #c62828;
+  margin-bottom: 12px;
+}
+
+.promotion-card .price-line {
+  font-size: 19px;
+}
+
+.promotion-card .price-line strong {
+  font-size: 34px;
+  color: #c62828;
+}
+
+.promotion-note {
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* Classic and Extended */
+
+.service-card h2 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.1;
+  margin-bottom: 11px;
 }
 
 .price-line {
   font-family: Arial, Helvetica, sans-serif;
-
   font-size: 16px;
-
   line-height: 1.35;
-
-  white-space: normal;
-
   margin-bottom: 4px;
 }
 
 .price-line strong {
   font-family: "Times New Roman", Times, serif;
-
   font-size: 23px;
-
   font-weight: 600;
 }
 
 .price-description {
   font-family: Arial, Helvetica, sans-serif;
-
   font-size: 15px;
-
   line-height: 1.35;
-
   margin-bottom: 12px;
-
-  white-space: normal;
 }
 
 /* =================================
-STATEMENTS
+INTRODUCTION
 ================================= */
 
 .statement {
   width: 65%;
-
   max-width: 900px;
 
-  margin: 9vh auto 0;
+  margin: 5vh auto 0;
 
   text-align: center;
-}
-
-@media (min-width: 901px) {
-  .statement {
-    position: relative;
-
-    top: 20px;
-  }
+  position: static;
 }
 
 .statement p {
   font-family: "Times New Roman", Times, serif;
-
   font-size: 18px;
-
   font-weight: 400;
-
-  line-height: 1.25;
-
-  margin-bottom: 5px;
-
+  line-height: 1.35;
   white-space: normal;
-}
-
-.statement .final-line {
-  color: #000;
-
-  font-weight: 700;
+  margin-bottom: 5px;
 }
 
 /* =================================
-GET IN TOUCH
+CONTACT
 ================================= */
 
-.coming-soon {
+.contact-area {
   position: absolute;
 
   left: 0;
   right: 0;
-
   bottom: 3vh;
 
   width: 100%;
 
   font-family: "Times New Roman", Times, serif;
-
   font-size: 17px;
-
   font-weight: 400;
 
   text-align: center;
+}
+
+.contact-area p {
+  display: block;
+  margin: 10px 0;
+}
+
+.contact-area a {
+  color: #000;
+  text-decoration: none;
+}
+
+/* Instagram and TikTok side by side */
+
+.contact-area p:last-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+}
+
+.contact-area p:last-child a {
+  display: inline-block;
 }
 
 /* =================================
 TABLET
 ================================= */
 
-@media (max-width: 1100px) {
-
-  .hero {
-    padding-top: 3vh;
-  }
+@media (min-width: 651px) and (max-width: 1100px) {
 
   .services {
-    width: 80%;
-    max-width: 1000px;
-
-    column-gap: 55px;
-
-    margin-top: 8vh;
+    width: 85%;
+    column-gap: 30px;
+    margin-top: 4vh;
   }
 
   .service-card h2 {
-    font-size: 22px;
-  }
-
-  .price-line {
-    font-size: 15px;
-  }
-
-  .price-line strong {
     font-size: 22px;
   }
 
@@ -307,11 +286,12 @@ TABLET
   }
 
   .statement {
-    margin-top: 7vh;
+    width: 75%;
+    margin-top: 4vh;
   }
 
   .statement p {
-    font-size: 17px;
+    font-size: 16px;
   }
 }
 
@@ -319,33 +299,34 @@ TABLET
 MOBILE
 ================================= */
 
-@media (max-width: 900px) {
+@media (max-width: 650px) {
 
   html,
   body {
+    width: 100%;
     height: auto;
     min-height: 100%;
+    overflow-x: hidden;
     overflow-y: auto;
   }
 
   body {
+    min-height: 100vh;
+    height: auto;
     background-attachment: scroll;
   }
 
   .page {
     width: 100%;
-
     height: auto;
     min-height: 100vh;
 
     overflow: visible;
 
-    padding: 30px 6vw 65px;
+    padding: 30px 6vw 35px;
   }
 
   .hero {
-    width: 100%;
-
     padding-top: 0;
   }
 
@@ -355,17 +336,13 @@ MOBILE
 
   .short-line {
     width: 80%;
-
     max-width: 430px;
-
     margin: 7px auto 11px;
   }
 
   .slogan {
     font-size: 23px;
-
     line-height: 1.2;
-
     white-space: normal;
   }
 
@@ -373,81 +350,61 @@ MOBILE
     width: 100%;
     max-width: 100%;
 
-    margin-top: 45px;
+    margin-top: 40px;
 
-    grid-template-columns: 1fr 1fr;
-
-    column-gap: 24px;
-
-    transform: none;
+    grid-template-columns: 1fr;
+    row-gap: 28px;
+    column-gap: 0;
   }
 
-  .service-card.citizenship {
-    position: static;
+  .promotion-card {
+    grid-column: 1;
+    padding: 5px 5px 12px;
+  }
+
+  .promotion-card h2 {
+    font-size: 27px;
+  }
+
+  .promotion-card .price-line strong {
+    font-size: 30px;
   }
 
   .service-card h2 {
-    font-size: 19px;
-
-    white-space: normal;
+    font-size: 21px;
   }
 
   .price-line {
-    font-size: 14px;
-
-    white-space: normal;
-
-    line-height: 1.35;
-  }
-
-  .price-line strong {
-    font-size: 20px;
+    font-size: 15px;
   }
 
   .price-description {
     font-size: 14px;
-
-    line-height: 1.35;
-
-    margin-bottom: 12px;
+    line-height: 1.45;
   }
 
   .statement {
     width: 100%;
-
-    margin: 45px auto 0;
-
-    position: static;
+    margin: 40px auto 0;
   }
 
   .statement p {
     font-size: 16px;
-
-    white-space: normal;
-
-    line-height: 1.3;
+    line-height: 1.45;
   }
 
-  .coming-soon {
+  .contact-area {
     position: static;
-
     width: 100%;
-
-    margin-top: 55px;
-
+    margin-top: 45px;
+    padding-bottom: 10px;
     font-size: 16px;
   }
-}
 
-/* =================================
-SMALL PHONES
-================================= */
-
-@media (max-width: 650px) {
-
-  .services {
-    grid-template-columns: 1fr;
-
-    row-gap: 28px;
+  .contact-area p:last-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
   }
 }

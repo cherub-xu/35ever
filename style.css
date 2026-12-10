@@ -1,410 +1,327 @@
 
-/* =================================
-GLOBAL
-================================= */
-
 * {
   box-sizing: border-box;
-  margin: 0;
-  padding: 0;
 }
-
-/* =================================
-PAGE
-================================= */
 
 html,
 body {
   width: 100%;
   height: 100%;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  position: relative;
-  width: 100%;
-  height: 100vh;
-
-  color: #000;
   font-family: Arial, Helvetica, sans-serif;
-
-  background-image: url("IMG_3888.jpg");
+  color: #171717;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)),
+    url("IMG_3888.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
-/* =================================
-BACKGROUND
-================================= */
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-
-  background: rgba(255, 255, 255, 0.95);
-  pointer-events: none;
-}
-
-body::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
-
-  pointer-events: none;
-}
-
-/* =================================
-MAIN PAGE
-================================= */
+/* DESKTOP: everything fits within one screen */
 
 .page {
-  position: relative;
-  z-index: 1;
-
   width: 100%;
   height: 100vh;
-
-  margin: 0;
-  overflow: hidden;
-
-  text-align: center;
-}
-
-/* =================================
-BRAND
-================================= */
-
-.hero {
-  width: 100%;
-  padding-top: 3.5vh;
-  text-align: center;
-}
-
-.hero h1 {
-  font-family: "Times New Roman", Times, serif;
-  font-size: clamp(48px, 4.8vw, 68px);
-  font-weight: 400;
-  letter-spacing: 3px;
-  line-height: 1;
-}
-
-.short-line {
-  width: 430px;
-  max-width: 55vw;
-  height: 1px;
-
-  margin: 7px auto 11px;
-
-  background: #000;
-}
-
-.slogan {
-  font-family: "Times New Roman", Times, serif;
-  font-size: clamp(22px, 2.2vw, 31px);
-  font-weight: 400;
-  line-height: 1.2;
-  white-space: nowrap;
-}
-
-/* =================================
-SERVICES
-================================= */
-
-.services {
-  width: 80%;
-  max-width: 1000px;
-
-  margin: 5vh auto 0;
-
+  height: 100dvh;
+  padding: 18px 30px 14px;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-
-  column-gap: 40px;
-  row-gap: 24px;
-
-  text-align: left;
-  align-items: start;
-  transform: none;
+  grid-template-rows: auto 1fr auto;
+  overflow: hidden;
 }
 
-.service-card {
-  min-width: 0;
-  width: 100%;
-}
-
-/* Promotion occupies the entire first row */
-
-.promotion-card {
-  grid-column: 1 / -1;
-  text-align: center;
-  padding: 5px 20px 15px;
-}
-
-.promotion-card h2 {
-  font-family: "Times New Roman", Times, serif;
-  font-size: clamp(28px, 3.5vw, 42px);
-  font-weight: 700;
-  color: #c62828;
-  margin-bottom: 12px;
-}
-
-.promotion-card .price-line {
-  font-size: 19px;
-}
-
-.promotion-card .price-line strong {
-  font-size: 34px;
-  color: #c62828;
-}
-
-.promotion-note {
-  margin-top: 12px;
-  font-weight: 600;
-  font-size: 15px;
-}
-
-/* Classic and Extended */
-
-.service-card h2 {
-  font-family: "Times New Roman", Times, serif;
-  font-size: 25px;
-  font-weight: 400;
-  line-height: 1.1;
-  margin-bottom: 11px;
-}
-
-.price-line {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
-  line-height: 1.35;
-  margin-bottom: 4px;
-}
-
-.price-line strong {
-  font-family: "Times New Roman", Times, serif;
-  font-size: 23px;
-  font-weight: 600;
-}
-
-.price-description {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 15px;
-  line-height: 1.35;
-  margin-bottom: 12px;
-}
-
-/* =================================
-INTRODUCTION
-================================= */
-
-.statement {
-  width: 65%;
-  max-width: 900px;
-
-  margin: 5vh auto 0;
-
-  text-align: center;
-  position: static;
-}
-
-.statement p {
-  font-family: "Times New Roman", Times, serif;
-  font-size: 18px;
-  font-weight: 400;
-  line-height: 1.35;
-  white-space: normal;
-  margin-bottom: 5px;
-}
-
-/* =================================
-CONTACT
-================================= */
-
-.contact-area {
-  position: absolute;
-
-  left: 0;
-  right: 0;
-  bottom: 3vh;
-
-  width: 100%;
-
-  font-family: "Times New Roman", Times, serif;
-  font-size: 17px;
-  font-weight: 400;
-
+.header {
   text-align: center;
 }
 
-.contact-area p {
-  display: block;
-  margin: 10px 0;
+.header h1 {
+  margin: 0;
+  font-size: 38px;
+  font-weight: 500;
+  letter-spacing: 9px;
 }
 
-.contact-area a {
-  color: #000;
-  text-decoration: none;
+.tagline {
+  margin: 7px 0 0;
+  font-size: 13px;
+  letter-spacing: 2px;
 }
 
-/* Instagram and TikTok side by side */
-
-.contact-area p:last-child {
+.main-content {
+  min-height: 0;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: 22px;
 }
 
-.contact-area p:last-child a {
-  display: inline-block;
+.services {
+  width: 90%;
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 30px;
 }
 
-/* =================================
-TABLET
-================================= */
+.service-card {
+  padding: 14px 20px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(0, 0, 0, 0.13);
+}
 
-@media (min-width: 651px) and (max-width: 1100px) {
+.service-card h2 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+.promotion-card {
+  grid-column: 1 / -1;
+  padding: 15px 22px;
+  border: 1px solid rgba(198, 40, 40, 0.45);
+}
+
+.promotion-card h2 {
+  margin-bottom: 7px;
+  color: #c62828;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.price {
+  margin: 5px 0 8px;
+  font-size: 17px;
+}
+
+.price strong {
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.promotion-card .price {
+  color: #c62828;
+}
+
+.description {
+  max-width: 620px;
+  margin: 0 auto;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.offer-note {
+  margin: 7px 0 0;
+  color: #c62828;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.statement {
+  width: 75%;
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.statement p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contact-area {
+  text-align: center;
+  padding: 5px 0 2px;
+}
+
+.email {
+  margin: 0 0 9px;
+  font-size: 13px;
+}
+
+.contact-area a {
+  color: #171717;
+  text-decoration: none;
+}
+
+.contact-area a:hover {
+  text-decoration: underline;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-size: 13px;
+}
+
+.social-divider {
+  display: block;
+  width: 1px;
+  height: 15px;
+  background: #555;
+}
+
+/* Short desktop screens */
+
+@media (min-width: 901px) and (max-height: 700px) {
+  .page {
+    padding-top: 10px;
+    padding-bottom: 8px;
+  }
+
+  .header h1 {
+    font-size: 32px;
+  }
+
+  .main-content {
+    gap: 12px;
+  }
 
   .services {
-    width: 85%;
-    column-gap: 30px;
-    margin-top: 4vh;
+    gap: 9px 22px;
+  }
+
+  .service-card {
+    padding: 9px 15px;
+  }
+
+  .promotion-card {
+    padding: 10px 18px;
+  }
+
+  .promotion-card h2 {
+    font-size: 21px;
   }
 
   .service-card h2 {
+    font-size: 15px;
+  }
+
+  .price {
+    margin: 3px 0 5px;
+    font-size: 15px;
+  }
+
+  .price strong {
     font-size: 22px;
   }
 
-  .price-description {
-    font-size: 14px;
+  .description {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .offer-note {
+    margin-top: 4px;
+    font-size: 11px;
   }
 
   .statement {
-    width: 75%;
-    margin-top: 4vh;
+    width: 80%;
   }
 
   .statement p {
-    font-size: 16px;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .email {
+    margin-bottom: 5px;
   }
 }
 
-/* =================================
-MOBILE
-================================= */
+/* TABLET AND MOBILE: allow normal scrolling */
 
-@media (max-width: 650px) {
-
-  html,
+@media (max-width: 900px) {
   body {
-    width: 100%;
-    height: auto;
-    min-height: 100%;
-    overflow-x: hidden;
-    overflow-y: auto;
-  }
-
-  body {
-    min-height: 100vh;
-    height: auto;
     background-attachment: scroll;
   }
 
   .page {
-    width: 100%;
     height: auto;
     min-height: 100vh;
-
+    min-height: 100svh;
+    padding: 28px 18px 24px;
+    display: flex;
+    flex-direction: column;
     overflow: visible;
-
-    padding: 30px 6vw 35px;
   }
 
-  .hero {
-    padding-top: 0;
+  .header h1 {
+    font-size: 32px;
   }
 
-  .hero h1 {
-    font-size: 56px;
-  }
-
-  .short-line {
-    width: 80%;
-    max-width: 430px;
-    margin: 7px auto 11px;
-  }
-
-  .slogan {
-    font-size: 23px;
-    line-height: 1.2;
-    white-space: normal;
+  .main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 30px 0 25px;
   }
 
   .services {
     width: 100%;
-    max-width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    gap: 13px;
+  }
 
-    margin-top: 40px;
-
-    grid-template-columns: 1fr;
-    row-gap: 28px;
-    column-gap: 0;
+  .service-card {
+    padding: 17px 14px;
   }
 
   .promotion-card {
-    grid-column: 1;
-    padding: 5px 5px 12px;
+    padding: 19px 15px;
   }
 
-  .promotion-card h2 {
-    font-size: 27px;
+  .statement {
+    width: 90%;
   }
 
-  .promotion-card .price-line strong {
-    font-size: 30px;
+  .statement p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .contact-area {
+    margin-top: auto;
+    padding-top: 15px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 600px) {
+  .services {
+    grid-template-columns: 1fr;
+  }
+
+  .promotion-card {
+    grid-column: auto;
   }
 
   .service-card h2 {
+    font-size: 16px;
+  }
+
+  .promotion-card h2 {
     font-size: 21px;
-  }
-
-  .price-line {
-    font-size: 15px;
-  }
-
-  .price-description {
-    font-size: 14px;
-    line-height: 1.45;
   }
 
   .statement {
     width: 100%;
-    margin: 40px auto 0;
   }
 
-  .statement p {
-    font-size: 16px;
-    line-height: 1.45;
-  }
-
-  .contact-area {
-    position: static;
-    width: 100%;
-    margin-top: 45px;
-    padding-bottom: 10px;
-    font-size: 16px;
-  }
-
-  .contact-area p:last-child {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
+  .social-links {
+    gap: 13px;
   }
 }

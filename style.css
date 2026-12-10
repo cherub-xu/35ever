@@ -1,4 +1,6 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+
 * {
   box-sizing: border-box;
 }
@@ -22,7 +24,7 @@ body {
   background-repeat: no-repeat;
 }
 
-/* DESKTOP: fixed full-screen layout */
+/* DESKTOP */
 
 .page {
   width: 100%;
@@ -40,17 +42,20 @@ body {
 
 .header h1 {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(36px, 3.2vw, 44px);
+  font-family: "Alex Brush", cursive;
+  font-size: clamp(66px, 5.5vw, 82px);
   font-weight: 400;
-  letter-spacing: 10px;
-  color: #292722;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+  color: #302820;
+  line-height: 1.05;
 }
 
 .tagline {
   margin: 9px 0 0;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 15px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 18px;
+  font-style: italic;
   letter-spacing: 2px;
   color: #71695f;
 }
@@ -82,7 +87,7 @@ body {
 .service-card h2 {
   margin: 0 0 10px;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 20px;
+  font-size: 21px;
   font-weight: 400;
   letter-spacing: 3px;
   color: #39342d;
@@ -107,12 +112,12 @@ body {
 .price {
   margin: 5px 0 9px;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 19px;
+  font-size: 20px;
   color: #62594f;
 }
 
 .price strong {
-  font-size: 30px;
+  font-size: 32px;
   font-weight: 400;
   color: #292722;
 }
@@ -125,15 +130,15 @@ body {
 .description {
   max-width: 650px;
   margin: 0 auto;
-  font-size: 14px;
-  line-height: 1.55;
+  font-size: 15px;
+  line-height: 1.6;
   color: #625d55;
 }
 
 .offer-note {
   margin: 8px 0 0;
   color: #963e35;
-  font-size: 13px;
+  font-size: 14px;
   letter-spacing: 0.3px;
 }
 
@@ -147,7 +152,7 @@ body {
 .statement p {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.65;
   font-weight: 400;
   color: #514b43;
@@ -163,7 +168,7 @@ body {
 
 .email {
   margin: 0 0 10px;
-  font-size: 14px;
+  font-size: 15px;
   letter-spacing: 0.5px;
 }
 
@@ -182,7 +187,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: 17px;
-  font-size: 14px;
+  font-size: 15px;
   letter-spacing: 0.5px;
 }
 
@@ -203,12 +208,12 @@ body {
   }
 
   .header h1 {
-    font-size: 34px;
+    font-size: 66px;
   }
 
   .tagline {
     margin-top: 5px;
-    font-size: 13px;
+    font-size: 16px;
   }
 
   .main-content {
@@ -237,21 +242,21 @@ body {
 
   .price {
     margin: 3px 0 5px;
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .price strong {
-    font-size: 25px;
+    font-size: 26px;
   }
 
   .description {
-    font-size: 12px;
-    line-height: 1.4;
+    font-size: 13px;
+    line-height: 1.45;
   }
 
   .offer-note {
     margin-top: 4px;
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .statement {
@@ -259,7 +264,7 @@ body {
   }
 
   .statement p {
-    font-size: 13px;
+    font-size: 15px;
     line-height: 1.45;
   }
 
@@ -293,11 +298,11 @@ body {
   }
 
   .header h1 {
-    font-size: 35px;
+    font-size: 64px;
   }
 
   .tagline {
-    font-size: 13px;
+    font-size: 16px;
   }
 
   .main-content {
@@ -331,7 +336,7 @@ body {
   }
 
   .description {
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.6;
   }
 
@@ -340,7 +345,7 @@ body {
   }
 
   .statement p {
-    font-size: 15px;
+    font-size: 17px;
     line-height: 1.7;
   }
 

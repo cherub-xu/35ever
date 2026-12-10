@@ -7,7 +7,94 @@
 
   <title>35 EVER | Wedding Registration Photography</title>
 
-  <link rel="stylesheet" href="style.css?v=46">
+  <link rel="stylesheet" href="style.css?v=47">
+
+  <style>
+    .services {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      width: 100%;
+    }
+
+    .services .service-card {
+      width: 100%;
+      box-sizing: border-box;
+      min-width: 0;
+    }
+
+    .promotion-card {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .promotion-card h2 {
+      color: #c62828;
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .promotion-card .price-line {
+      font-size: 22px;
+    }
+
+    .promotion-card .price-line strong {
+      font-size: 36px;
+      color: #c62828;
+    }
+
+    .promotion-note {
+      margin-top: 15px;
+      font-weight: 600;
+    }
+
+    .statement {
+      width: 65%;
+      max-width: 900px;
+      margin: 55px auto 0 !important;
+      line-height: 1.8;
+      text-align: center;
+      clear: both;
+    }
+
+    .contact-area {
+      clear: both;
+      width: 100%;
+      text-align: center;
+      margin: 55px auto 25px;
+      padding-top: 20px;
+      position: relative;
+    }
+
+    .contact-area p {
+      margin: 12px 0;
+    }
+
+    .contact-area a {
+      color: #000;
+      text-decoration: none;
+    }
+
+    @media (max-width: 650px) {
+      .services {
+        grid-template-columns: 1fr;
+      }
+
+      .promotion-card {
+        grid-column: 1;
+      }
+
+      .statement {
+        width: 90%;
+      }
+
+      .contact-area {
+        margin-top: 40px;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -29,30 +116,30 @@
 
     <section class="services">
 
-      <!-- Launch Promotion Offer -->
-      <div class="service-card wedding">
+      <!-- Launch Promotion -->
+      <div class="service-card promotion-card">
 
-        <h2>Launch Promotion Offer</h2>
+        <h2>LAUNCH PROMOTION OFFER</h2>
 
         <div class="price-line">
           <strong>£99</strong> — 30 minutes
         </div>
 
         <div class="price-description">
-          A special introductory offer for couples celebrating their marriage registration. A relaxed 30-minute session capturing your ceremony, couple portraits and the moments that matter.
+          A special introductory offer for couples celebrating their marriage registration. Capture your ceremony, couple portraits and the moments that matter.
         </div>
 
-        <div class="price-description">
-          <strong>Only 5 introductory bookings available.</strong>
+        <div class="promotion-note">
+          Only 5 introductory bookings available.
         </div>
 
       </div>
 
 
-      <!-- Classic Package -->
-      <div class="service-card citizenship">
+      <!-- Classic -->
+      <div class="service-card">
 
-        <h2>Classic</h2>
+        <h2>CLASSIC</h2>
 
         <div class="price-line">
           <strong>£299</strong> — 1 hour
@@ -65,10 +152,10 @@
       </div>
 
 
-      <!-- Extended Package -->
-      <div class="service-card wedding">
+      <!-- Extended -->
+      <div class="service-card">
 
-        <h2>Extended</h2>
+        <h2>EXTENDED</h2>
 
         <div class="price-line">
           <strong>£499</strong> — 2 hours
@@ -83,20 +170,21 @@
     </section>
 
 
-    <section class="statement" style="width: 65%; max-width: 900px; margin-left: auto; margin-right: auto;">
+    <!-- Introduction -->
+    <section class="statement">
 
-      <p style="text-align: center;">
-        Some moments deserve more than a quick snapshot. We take a natural, unobtrusive approach to wedding registration photography, focusing on the people, emotions and little details you’ll want to remember. From the ceremony itself to the photographs with family and friends, we document your day simply and beautifully — without making it feel like a photoshoot.
+      <p>
+        Some moments deserve more than a quick snapshot. We take a natural, unobtrusive approach to wedding registration photography, focusing on the people, emotions and little details you’ll want to remember. From the ceremony itself to photographs with family and friends, we document your day simply and beautifully, preserving the memories that matter.
       </p>
 
     </section>
 
 
-    <div class="coming-soon">
+    <!-- Contact and Social Media -->
+    <div class="contact-area">
 
       <p>
-        <a href="mailto:info@35ever.com"
-           style="color:#000; text-decoration:none;">
+        <a href="mailto:info@35ever.com">
           info@35ever.com
         </a>
       </p>
@@ -104,11 +192,12 @@
       <p>
         <a href="https://www.instagram.com/35.ever/"
            target="_blank"
-           rel="noopener"
-           style="color:#000; text-decoration:none;">
+           rel="noopener">
           Instagram
         </a>
+
         &nbsp;&nbsp;&nbsp;
+
         <a href="https://www.tiktok.com/@35.ever"
            target="_blank"
            rel="noopener">
